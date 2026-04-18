@@ -1,0 +1,4 @@
+Đoạn if (guestName == null) không bao giờ được thực thi vì @CookieValue mặc định là bắt buộc (required = true)
+Khi người dùng truy cập lần đầu chưa có cookie guest_name nên Spring sẽ ném lỗi MissingRequestCookieException ngay
+từ bước nhận request trước khi phương thức homePage() được gọi
+Vì vậy chương trình không hề chạy vào bên trong hàm, nên việc kiểm tra guestName == null là vô nghĩa
